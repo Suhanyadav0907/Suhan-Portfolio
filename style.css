@@ -824,7 +824,7 @@ button:focus-visible {
 
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: stretch;
     gap: 24px;
 }
@@ -900,6 +900,27 @@ button:focus-visible {
     background-color: var(--accent-soft);
     border: 1px solid var(--accent-border);
     color: var(--accent);
+}
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 14px;
+}
+
+.project-link {
+    display: inline-flex;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--accent);
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.project-link:hover {
+    color: var(--accent-hover);
+    transform: translateX(3px);
 }
 
 /* =====================================================
